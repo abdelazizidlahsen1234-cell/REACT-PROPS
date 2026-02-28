@@ -1,0 +1,18 @@
+
+
+
+.grid img {
+    border-color: gray;
+    border: 2px solid;
+    margin: 10px;
+    padding: 10px;
+}
+
+
+.grid .mx-auto:hover {
+    border-color: lime;
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    background-image: radial-gradient(circle at center, rgba(255, 255, 255, 0.5), transparent);
+    
+}
